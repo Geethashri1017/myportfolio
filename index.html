@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geethashri M S | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: white;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #151d33;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* HOME */
+#home {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(120deg, #171d3b, #29204b);
+}
+
+.home-box {
+    max-width: 750px;
+}
+
+.home-box h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.home-box span {
+    color: #a78bfa;
+}
+
+.home-box p {
+    color: #d1d5db;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #8b5cf6;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* COMMON SECTION */
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #a78bfa;
+    margin-bottom: 40px;
+}
+
+/* BOX LAYOUT */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.box {
+    background: #18233d;
+    border: 1px solid #514477;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+    box-shadow: 0 8px 25px rgba(139,92,246,0.2);
+}
+
+.box h2 {
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+.box h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.box p {
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+/* ABOUT */
+.about-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* SKILLS */
+.skill {
+    text-align: center;
+    font-size: 20px;
+    color: #c4b5fd;
+}
+
+/* PROJECT */
+.project-box {
+    border-left: 5px solid #a78bfa;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+    background: #111a30;
+}
+
+#contact .box {
+    max-width: 650px;
+    margin: auto;
+    text-align: left;
+}
+
+/* FOOTER */
+footer {
+    background: #151d33;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+}
+
+footer h2 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+/* MOBILE */
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .home-box h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h2 class="logo">GEETHASHRI.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <div class="home-box">
+        <p>WELCOME TO MY PERSONAL PORTFOLIO</p>
+        <h1>Hello, I'm <span>Geethashri M S</span></h1>
+        <h2>B.Sc. Software Systems Student</h2>
+        <p>
+            I am a passionate first-year student interested in
+            technology, programming and software development.
+            I love learning new skills and creating innovative ideas.
+        </p>
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1 class="section-title">About Me</h1>
+
+    <div class="about-info">
+        <div class="box">
+            <h2>Who Am I?</h2>
+            <p>
+                I am Geethashri M S, a first-year B.Sc. Software
+                Systems student at Kongu Engineering College, Erode.
+                My goal is to become a skilled software professional
+                by improving my technical knowledge and programming skills.
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>Personal Information</h2>
+            <p><b>Name:</b> Geethashri M S</p>
+            <p><b>Degree:</b> B.Sc. Software Systems</p>
+            <p><b>Year:</b> First Year</p>
+            <p><b>College:</b> Kongu Engineering College</p>
+            <p><b>Location:</b> Kodumudi, Tamil Nadu</p>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h1 class="section-title">My Education</h1>
+
+    <div class="card-container">
+        <div class="box">
+            <h2>01 | Undergraduate</h2>
+            <h3>B.Sc. Software Systems</h3>
+            <p>Kongu Engineering College, Erode</p>
+            <p>2026 – Present</p>
+        </div>
+
+        <div class="box">
+            <h2>02 | Higher Secondary</h2>
+            <h3>Class XII</h3>
+            <p>Sri Aanoor Vidyalaya Matric Hr Sec School</p>
+            <p>Percentage: 91.6%</p>
+        </div>
+
+        <div class="box">
+            <h2>03 | Secondary</h2>
+            <h3>Class X</h3>
+            <p>Sri Aanoor Vidyalaya Matric Hr Sec School</p>
+            <p>Percentage: 88.2%</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h1 class="section-title">My Skills</h1>
+
+    <div class="card-container">
+        <div class="box skill">
+            <h2>Communication</h2>
+            <p>Expressing ideas effectively.</p>
+        </div>
+
+        <div class="box skill">
+            <h2>Teamwork</h2>
+            <p>Working together towards common goals.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+    <h1 class="section-title">My Learning Roadmap</h1>
+
+    <div class="card-container">
+        <div class="box">
+            <h2>01</h2>
+            <p>Programming Fundamentals</p>
+        </div>
+
+        <div class="box">
+            <h2>02</h2>
+            <p>Web Development</p>
+        </div>
+
+        <div class="box">
+            <h2>03</h2>
+            <p>Practical Projects</p>
+        </div>
+
+        <div class="box">
+            <h2>04</h2>
+            <p>Explore New Technologies</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h1 class="section-title">My Projects</h1>
+
+    <div class="box project-box">
+        <h2>Smart Ambulance Traffic Management System</h2>
+        <p>
+            A project focused on developing a smart ambulance
+            traffic management system to support emergency
+            transportation.
+        </p>
+        <p><b>Category:</b> Academic Project</p>
+    </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certifications">
+    <h1 class="section-title">Certifications</h1>
+
+    <div class="box">
+        <h2>Smart Ambulance Traffic Management System</h2>
+        <p>Project Certificate</p>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+    <h1 class="section-title">Achievements</h1>
+
+    <div class="card-container">
+        <div class="box">
+            <h2>Academic Achievements</h2>
+            <p>Not provided</p>
+        </div>
+
+        <div class="box">
+            <h2>Event Participation</h2>
+            <p>Not provided</p>
+        </div>
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities">
+    <h1 class="section-title">Extracurricular Activities</h1>
+
+    <div class="box">
+        <h2>Volunteering</h2>
+        <p>Participating in volunteering activities.</p>
+    </div>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages">
+    <h1 class="section-title">Languages</h1>
+
+    <div class="box">
+        <h2>English</h2>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h1 class="section-title">Let's Connect!</h1>
+
+    <div class="box">
+        <h2>Contact Information</h2>
+        <p><b>Phone:</b> 8610598848</p>
+        <p><b>Email:</b> geethashrishankar2009@gmail.com</p>
+        <p><b>Location:</b> Kodumudi, Tamil Nadu</p>
+        <a href="mailto:geethashrishankar2009@gmail.com" class="btn">
+            Send Email
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>GEETHASHRI.</h2>
+    <p>Designed & Developed by Geethashri M S</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
